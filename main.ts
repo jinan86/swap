@@ -2,7 +2,7 @@ import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const input = process.env.MAKEFUN_INPUT_DIR || "/input";
 const output = process.env.MAKEFUN_OUTPUT_DIR || "/output";
-const name = readdirSync(input)[0];
+const name = readdirSync(input).find((file) => file.endsWith(".in"));
 const data = readFileSync(input + "/" + name);
 for (let i = 0; i < data.length; i++) {
   const byte = data[i];
