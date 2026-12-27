@@ -1,0 +1,8 @@
+# Swap
+
+[![make.fun competition](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e.svg)](https://make.fun/c/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/jinan86/swap/rank.svg)](https://make.fun/c/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e/jinan86/swap/reward.svg)](https://make.fun/c/u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e)
+
+Swaps the case of every ASCII letter in the input text, leaving every
+other byte unchanged.
